@@ -138,6 +138,7 @@ section > p{
     color: #1800f0;
 }
 
-button{
+.botao-comprar{
     opacity: 80%;
+    background: linear-gradient(0deg, #ffecd1 24%, #406e8e 87%);
 }
